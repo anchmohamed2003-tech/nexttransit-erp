@@ -1,5 +1,7 @@
 # Next Transit ERP
 
+An ERP platform for managing internal company activities.
+
 The Python backend serves the original NextTransit ERP HTML interface and
 persists its existing modules in SQLite locally or PostgreSQL when `DATABASE_URL`
 is configured. Catalogue and Engineering use the
