@@ -13,7 +13,7 @@ the interface.
 From `C:\Projects\nexttransit-erp`, run:
 
 ```powershell
-python app.py
+python app.py --local-test
 ```
 
 Open <http://127.0.0.1:5000>. On first run, create the administrator account.
